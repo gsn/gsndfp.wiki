@@ -36,6 +36,20 @@ example: _**page**_ (order summary), _**evtcategory**_ (checkout), _**evtname**_
 - formatted source: https://github.com/gsn/gsndfp/blob/master/demo/index.html
 
 # action trigger
-- setup default action value with the method: Gsn.Advertising.setDefault
+initialize default action data with: **Gsn.Advertising.setDefault**
+
 - just tag any dom element with class="gsnaction"
 - provide action specific data-gsn-{parameter}="{value}"
+
+Alternatively, manual refresh handling:
+- Method 1 - directly call Gsn.Advertising.refreshAdPods(additionalActionParameterObject);
+- Method 2 - call our action handler inside of your click event
+```
+$(someQuery).click(function(evt) {
+  Gsn.Advertising.actionHandler(evt);
+});
+```
+- Method 3 - use actionHandler directly
+```
+<div onclick="Gsn.Advertising.actionHandler" data-gsn-{parameter}="{value}"></div>
+```
