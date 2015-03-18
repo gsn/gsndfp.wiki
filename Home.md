@@ -29,3 +29,7 @@
       
 example: _**page**_ (order summary), _**evtcategory**_ (checkout), _**evtname**_ (transaction total), _**evtvalue**_ (100) for $100 
 # additional parameters TBD
+
+# demo
+http://gsn.github.io/gsndfp/demo/
+formatted source: https://github.com/gsn/gsndfp/blob/master/demo/index.html
