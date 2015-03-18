@@ -47,8 +47,13 @@ Alternatively, manual refresh handling:
 - Method 2 - call our action handler inside of your click event
 ```
 $(someQuery).click(function(evt) {
+  // do your event handling here
   Gsn.Advertising.actionHandler(evt);
+  // return something here
 });
+
+// or just do it directly
+$(someQuery).click(Gsn.Advertising.actionHandler);
 ```
 
 - Method 3 - use actionHandler directly
