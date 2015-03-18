@@ -27,5 +27,5 @@
 - _**evtcategory**_:      string describe how you want to categorize this event/action.  ie. this action is part of (checkout process, circular, coupon, etc...)
 - _**evtvalue**_:         number 
       
-example: _**page**_ (order summary), _**evtcategory**_ (checkout), _**evtname**_ (transaction total), _**evtvalue **_(100) for $100 
+example: _**page**_ (order summary), _**evtcategory**_ (checkout), _**evtname**_ (transaction total), _**evtvalue**_ (100) for $100 
 # additional parameters TBD
