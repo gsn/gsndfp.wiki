@@ -42,13 +42,15 @@ initialize default action data with: **Gsn.Advertising.setDefault**
 - provide action specific data-gsn-{parameter}="{value}"
 
 Alternatively, manual refresh handling:
-- Method 1 - directly call Gsn.Advertising.refreshAdPods(additionalActionParameterObject);
+- Method 1 - make direct call to Gsn.Advertising.refreshAdPods(additionalActionParameterObject);
+
 - Method 2 - call our action handler inside of your click event
 ```
 $(someQuery).click(function(evt) {
   Gsn.Advertising.actionHandler(evt);
 });
 ```
+
 - Method 3 - use actionHandler directly
 ```
 <div onclick="Gsn.Advertising.actionHandler" data-gsn-{parameter}="{value}"></div>
