@@ -1,4 +1,4 @@
-#Documentation for gsndfp parameters
+# parameters
 
 * required - please send this value
 * optional - we would love to have these values if it's not too much trouble
