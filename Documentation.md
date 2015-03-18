@@ -34,3 +34,8 @@ example: _**page**_ (order summary), _**evtcategory**_ (checkout), _**evtname**_
 # demo
 - http://gsn.github.io/gsndfp/demo/
 - formatted source: https://github.com/gsn/gsndfp/blob/master/demo/index.html
+
+# action trigger
+- setup default action value with the method: Gsn.Advertising.setDefault
+- just tag any dom element with class="gsnaction"
+- provide action specific data-gsn-{parameter}="{value}"
