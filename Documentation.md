@@ -52,7 +52,7 @@ $(someQuery).click(function(evt) {
   // return something here
 });
 
-// or just do it directly
+// or if you don't need to handle it yourself
 $(someQuery).click(Gsn.Advertising.actionHandler);
 ```
 
