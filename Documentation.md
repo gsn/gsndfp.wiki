@@ -62,7 +62,7 @@ $(someQuery).click(Gsn.Advertising.actionHandler);
 ```
 
 # Minimal script inclusion
-Include jQuery 1.7.1 or higher, then include a single script tag with data-gsnid="idProvidedByGSN".  If you are testing then you can also include the GSN test URL by providing a data-api="http://clientapi.beta.gsn.io".
+Include jQuery 1.7.1 or higher, then include a single script tag with data-gsnid="idProvidedByGSN".  If you are testing then you can also include the GSN test URL by providing a data-api="http://clientapi.beta.gsn.io/api/v1".
 ```
 <script src="../dist/gsndfp.js" data-gsnid="119"></script>
 ```
