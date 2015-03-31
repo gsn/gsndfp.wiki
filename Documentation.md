@@ -42,7 +42,7 @@ initialize default action data with: **Gsn.Advertising.setDefault**
 - provide action specific data-gsn-{parameter}="{value}"
 
 Alternatively, manual refresh handling:
-- Method 1 - make direct call to Gsn.Advertising.refreshAdPods(additionalActionParameterObject);
+- Method 1 - make direct call to Gsn.Advertising.refresh(additionalActionParameterObject);
 
 - Method 2 - call our action handler inside of your click event
 ```
