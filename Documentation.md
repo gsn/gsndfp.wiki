@@ -68,3 +68,10 @@ Include jQuery 1.7.1 or higher, then include a single script tag with data-gsnid
 ```
 
 Use the method _**Gsn.Advertising.setDefault**_ to set global defaults.  That's it!
+
+# Note
+For legacy compatibility, where trigger is not available, you can use a timer to refresh adpods:
+```
+<script src="../dist/gsndfp.js" data-gsnid="119" data-timer="30"></script>
+```
+Timer value in # of seconds.
